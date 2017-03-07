@@ -1,1 +1,1 @@
-[Contact Narayan Bhandari by visiting his personal website](www.narayan.id.au)
+Contact Narayan Bhandari by visiting his  [personal website](http://www.narayan.id.au/)
