@@ -19,8 +19,6 @@ In scape, Controller initialise it's own model  and get DataModel by invoking $c
 Route class take all request and depending on request it initialises controller (controller initialises it's corresponding model) and view. If error occurred during view and controller initialisation, request will be redirected to /error/error404, which is default error page.
 
 ## index.php
-
-All request are directed to index from .htaccess file. Index use Route to navigate through the user request.
 ---
     <?php
     /**
@@ -42,6 +40,7 @@ All request are directed to index from .htaccess file. Index use Route to naviga
 
 ---
 
+All request are directed to index from .htaccess file. Index use Route to navigate through the user request.
 Done, create MVC and everything will happen as magic. 
 Review app Home and Error provided to learn how to impliment MVC
 
