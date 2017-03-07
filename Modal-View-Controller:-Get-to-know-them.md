@@ -23,24 +23,24 @@ Route class take all request and depending on request it initialises controller 
 All request are directed to index from .htaccess file. Index use Route to navigate through the user request.
 
 
-`<?php
-/**
- * Created by PhpStorm.
- * User: narayanbhandari
- * Date: 8/2/17
- * Time: 5:08 PM
- */
-include_once("SCAPE/scInit.php");
-use SCAPE\source\scape\Route;
+`<?php`
+`/**`
+ `* Created by PhpStorm.`
+ `* User: narayanbhandari`
+ `* Date: 8/2/17`
+ `* Time: 5:08 PM`
+ `*/`
+`include_once("SCAPE/scInit.php");`
+`use SCAPE\source\scape\Route;`
 
-$controller =request("controller","get","home");   // module ie: HomeController name
-$view       =request("view","get",$controller);    // view name to render output
-$action     =request("action","get");              // action to call on controller otherwise nothing will called
+`$controller =request("controller","get","home");   // module ie: HomeController name`
+`$view       =request("view","get",$controller);    // view name to render output`
+`$action     =request("action","get");              // action to call on controller otherwise nothing will called`
 
-$run= new Route($controller,$view);                // initialisation complete, if failed redirected to /error/error404
-$run->call($action);                               // call $controller->$action() if exist otherwise nothing to execute
-$run->render();                                    // call view passing DataModel, a object containing [$key=>$value]
-`
+`$run= new Route($controller,$view);                // initialisation complete, if failed redirected to /error/error404`
+`$run->call($action);                               // call $controller->$action() if exist otherwise nothing to execute`
+`$run->render();                                    // call view passing DataModel, a object containing [$key=>$value]`
+
 
 Done, create MVC and everything will happen as magic. 
 Review app Home and Error provided to learn how to impliment MVC
